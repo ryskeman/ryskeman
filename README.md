@@ -14,7 +14,7 @@
 
 **Software Developer** with background in game development (**Unity / Unreal Engine**) and low-level systems engineering at **42 Madrid**. Focused on systems architecture in **C/C++** (manual memory management, UNIX processes/signals, 3D graphics rendering) and software development in **Python** and **C#**.
 
-- 🔭 **Currently building:** `A-Maze-Ing / Core 42 Curriculum`
+- 🔭 **Currently building:** `Codexion / Core 42 Curriculum`
 - 🧠 **Engineering focus:** Systems architecture, game engine tooling, algorithmic optimization, and zero-leak memory management.
 - 📍 **Based in:** Madrid, Spain
 - 📫 **Connect:** [GitHub](https://github.com/ryskeman) · [LinkedIn](https://www.linkedin.com/in/fernandoj-fernandezparis/)
@@ -42,7 +42,7 @@
   <img src="https://img.shields.io/badge/Valgrind-Memory_Analysis-informational?style=flat-square" alt="Valgrind" />
   <img src="https://img.shields.io/badge/GDB-Debugging-critical?style=flat-square" alt="GDB" />
   <img src="https://img.shields.io/badge/Norminette-42_Code_Style-informational?style=flat-square" alt="Norminette" />
-  <img src="https://img.shields.io/badge/Flake8-PEP_8-blue?style=flat-square" alt="Flake8" />
+  <img src="https://img.shields.io/badge/Flake8_%26_Mypy-PEP_8_/_Strict-blue?style=flat-square" alt="Flake8 & Mypy" />
 </p>
 
 ---
@@ -51,7 +51,8 @@
 
 - **Low-Level Systems & Concurrency:** Process synchronization, bitwise client-server IPC via UNIX signals ([Minitalk](https://github.com/ryskeman/Minitalk)), and custom file descriptor buffering ([GNL-42Next](https://github.com/ryskeman/GNL-42Next)).
 - **Algorithms & Data Structures:** Custom `libc` and linked list implementations ([Libft-42Next](https://github.com/ryskeman/Libft-42Next)), variadic function parsing ([ft_printf-42Next](https://github.com/ryskeman/ft_printf-42Next)), and complexity-bounded sorting algorithms ([push_swap-42Next](https://github.com/ryskeman/push_swap-42Next)).
+- **Procedural Generation & Pathfinding:** Algorithmic maze generation and graph traversal solving ([A-Maze-ing](https://github.com/ryskeman/a-maze-ing)).
 - **Graphics & Mathematics:** 3D isometric wireframe rendering and integer-based rasterization using Bresenham's line algorithm ([42FdF](https://github.com/ryskeman/42FdF)).
-- **Object-Oriented Python:** Modular design, exception handling, and data structures ([Python-Pool-42Next](https://github.com/ryskeman/Python-Pool-42Next)).
+- **Python Software Engineering (`py00` – `py10`):** OOP design patterns (Factory, Strategy), strict schema validation, lexical closures, `functools`, and custom decorators ([Python-Pool-42Next](https://github.com/ryskeman/Python-Pool-42Next)).
 
 > *Note: Repositories tagged with `-42Next` belong to the updated 42 Network curriculum.*
