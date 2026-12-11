@@ -14,7 +14,7 @@
 
 **Software Developer** with background in game development (**Unity / Unreal Engine**) and low-level systems engineering at **42 Madrid**. Focused on systems architecture in **C/C++** (manual memory management, UNIX processes/signals, 3D graphics rendering) and software development in **Python** and **C#**.
 
-- 🔭 **Currently building:** `Codexion / Core 42 Curriculum`
+- 🔭 **Currently building:** `Codexion / Common Core 42 Curriculum`
 - 🧠 **Engineering focus:** Systems architecture, game engine tooling, algorithmic optimization, and zero-leak memory management.
 - 📍 **Based in:** Madrid, Spain
 - 📫 **Connect:** [GitHub](https://github.com/ryskeman) · [LinkedIn](https://www.linkedin.com/in/fernandoj-fernandezparis/)
